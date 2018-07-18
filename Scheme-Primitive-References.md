@@ -1,3 +1,10 @@
+# Scheme Primitives Reference
+This document serves as a reference for the primitive procedures in the Scheme interpreter. Additional primitives only found in the complete interpreter are documented here.
+
+In all of the syntax definitions below, <x> refers to a required element x that can vary, while [x] refers to an optional element x. Ellipses indicate that there can be more than one of the preceding element. It is assumed for all of these primitives that the elements represent evaluated arguments not the literal expressions typed in.
+
+
+
 <h2 id="core-interpreter">Core Interpreter</h2>
 
 
